@@ -1,4 +1,14 @@
 package com.eugene.patterns.adapter;
 
-public class LoggerAdapter {
+import lombok.AllArgsConstructor;
+
+@AllArgsConstructor
+public class LoggerAdapter implements Logger {
+
+    private LoggerFromLibrary loggerFromLibrary;
+
+    @Override
+    public void log(String message) {
+        loggerFromLibrary.writeToConsole(message);
+    }
 }

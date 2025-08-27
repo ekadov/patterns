@@ -1,8 +1,8 @@
 package com.eugene.patterns.abstractfactory;
 
-public class MacButton implements Button {
+public class MacCheckbox implements Checkbox {
     @Override
     public void render() {
-        System.out.println("Rendering MacOS button");
+        System.out.println("Rendering MacOS checkbox");
     }
 }

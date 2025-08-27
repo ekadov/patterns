@@ -1,4 +1,8 @@
 package com.eugene.patterns.abstractfactory;
 
-public class MacButton {
+public class MacButton implements Button {
+    @Override
+    public void render() {
+        System.out.println("Rendering MacOS button");
+    }
 }

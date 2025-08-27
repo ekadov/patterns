@@ -1,6 +1,6 @@
 package com.eugene.patterns.mediator;
 
-public class EmailField implements UIComponent{
+public class PasswordField implements UIComponent{
     private FormMediator formMediator;
     private String value = "";
 

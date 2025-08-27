@@ -1,4 +1,4 @@
-package com.eugene.patterns.composite.files;
+package com.eugene.patterns.composite;
 
 public class File implements FileSystemItem {
     private final String name;

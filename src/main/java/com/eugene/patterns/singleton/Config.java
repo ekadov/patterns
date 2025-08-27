@@ -1,13 +1,22 @@
 package com.eugene.patterns.singleton;
 
-public class Singleton {
-    private static class SingletonHolder {
-        public static final Singleton INSTANCE = new Singleton();
-    }
+import lombok.AccessLevel;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
 
-    public static Singleton getInstance() {
+@Getter
+@NoArgsConstructor(access = AccessLevel.PRIVATE)
+public class Config {
+
+    private String baseUrl = "https://someUrl.com";
+    private String someParameter = "Some parameter";
+
+    public static Config getInstance() {
         return SingletonHolder.INSTANCE;
     }
 
-    
+    private static class SingletonHolder {
+        public static final Config INSTANCE = new Config();
+    }
+
 }

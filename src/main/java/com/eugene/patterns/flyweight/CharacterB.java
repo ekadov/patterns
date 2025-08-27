@@ -1,8 +1,8 @@
 package com.eugene.patterns.flyweight;
 
-public class CharacterA implements Character{
+public class CharacterB implements Character {
 
-    private final String symbol = "A";
+    private final String symbol = "B";
 
     @Override
     public void display(int x, int y) {

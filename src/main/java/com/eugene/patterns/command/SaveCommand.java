@@ -1,8 +1,8 @@
 package com.eugene.patterns.command;
 
-public class CopyCommand implements Command{
+public class SaveCommand implements Command {
     @Override
     public void execute() {
-        System.out.println("Copying the text...");
+        System.out.println("Saving the document...");
     }
 }

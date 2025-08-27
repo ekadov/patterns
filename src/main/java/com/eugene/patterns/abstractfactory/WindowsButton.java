@@ -1,4 +1,8 @@
 package com.eugene.patterns.abstractfactory;
 
-public class WindowsButton {
+public class WindowsButton implements Button {
+    @Override
+    public void render() {
+        System.out.println("Rendering Windows button");
+    }
 }

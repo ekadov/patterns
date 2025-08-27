@@ -1,4 +1,6 @@
 package com.eugene.patterns.visitor;
 
-public class DocumentVisitor {
+public interface DocumentVisitor {
+    void visit(TextElement textElement);
+    void visit(ImageElement textElement);
 }

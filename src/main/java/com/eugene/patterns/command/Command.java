@@ -1,4 +1,5 @@
 package com.eugene.patterns.command;
 
-public class Command {
+public interface Command {
+    void execute();
 }

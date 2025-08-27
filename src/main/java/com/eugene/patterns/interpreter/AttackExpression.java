@@ -1,15 +1,15 @@
 package com.eugene.patterns.interpreter;
 
-public class WaitExpression implements Expression{
+public class AttackExpression implements Expression {
 
-    private int duration;
+    private String target;
 
-    public WaitExpression(int duration) {
-        this.duration = duration;
+    public AttackExpression(String target) {
+        this.target = target;
     }
 
     @Override
     public void interpret(Context context) {
-        context.waitSeconds(duration);
+        context.attack(target);
     }
 }

@@ -3,7 +3,7 @@ package com.eugene.patterns.state;
 import lombok.AllArgsConstructor;
 
 @AllArgsConstructor
-public class SelectionState implements VendingState{
+public class GivingProductState implements VendingState{
     VendingMachine machine;
 
     @Override
@@ -13,12 +13,12 @@ public class SelectionState implements VendingState{
 
     @Override
     public void selectProduct() {
-        System.out.println("Product selected");
-        machine.selectProduct();
+        System.out.println("Product had been selected");
     }
 
     @Override
     public void giveTheProduct() {
-        System.out.println("Select product at first");
+        System.out.println("Take the product");
+        machine.setState(new CoinState(machine));
     }
 }

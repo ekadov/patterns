@@ -1,13 +1,13 @@
 package com.eugene.patterns.abstractfactory;
 
-public class WindowsFactory implements ElementFactory {
+public class MacFactory implements ElementFactory {
     @Override
     public Button createButton() {
-        return new WindowsButton();
+        return new MacButton();
     }
 
     @Override
     public Checkbox createCheckbox() {
-        return new WindowsCheckbox();
+        return new MacCheckbox();
     }
 }

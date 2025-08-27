@@ -1,13 +1,18 @@
 package com.eugene.patterns.visitor;
 
-public class PrintVisitor implements DocumentVisitor{
+import lombok.Getter;
+
+@Getter
+public class CharacterCountVisitor implements DocumentVisitor{
+    private int count = 0;
+
     @Override
     public void visit(TextElement textElement) {
-        System.out.println("Text: " + textElement.getText());
+        count += textElement.getText().length();
     }
 
     @Override
     public void visit(ImageElement imageElement) {
-        System.out.println("Image: " + imageElement.getUrl());
+
     }
 }

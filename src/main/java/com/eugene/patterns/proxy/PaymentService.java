@@ -1,4 +1,5 @@
 package com.eugene.patterns.proxy;
 
-public class PaymentService {
+public interface PaymentService {
+    void pay(String account, double amount);
 }

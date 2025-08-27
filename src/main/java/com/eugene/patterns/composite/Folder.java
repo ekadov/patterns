@@ -1,4 +1,4 @@
-package com.eugene.patterns.composite.files;
+package com.eugene.patterns.composite;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -19,7 +19,7 @@ public class Folder implements FileSystemItem {
     @Override
     public long getSize() {
         long total = 0;
-        for (FileSystemItem list: listOfItems) {
+        for (FileSystemItem list : listOfItems) {
             total += list.getSize();
         }
         return total;

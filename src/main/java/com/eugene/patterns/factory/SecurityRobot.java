@@ -1,8 +1,8 @@
 package com.eugene.patterns.factory;
 
-public class VacuumCleaningRobot implements Robot {
+public class SecurityRobot implements Robot {
     @Override
     public void work() {
-        System.out.println("I'm cleaning your room");
+        System.out.println("I'm securing your house");
     }
 }

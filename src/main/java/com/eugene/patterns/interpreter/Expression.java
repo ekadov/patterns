@@ -1,4 +1,5 @@
 package com.eugene.patterns.interpreter;
 
-public class Expression {
+public interface Expression {
+    void interpret(Context context);
 }

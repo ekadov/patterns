@@ -1,4 +1,7 @@
 package com.eugene.patterns.abstractfactory;
 
-public class ElementFactory {
+public interface ElementFactory {
+    Button createButton();
+
+    Checkbox createCheckbox();
 }

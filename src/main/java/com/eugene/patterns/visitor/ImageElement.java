@@ -5,8 +5,8 @@ import lombok.Getter;
 
 @AllArgsConstructor
 @Getter
-public class TextElement implements DocumentElement{
-    private String text;
+public class ImageElement implements DocumentElement{
+    private String url;
 
     @Override
     public void accept(DocumentVisitor visitor) {

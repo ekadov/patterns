@@ -1,8 +1,8 @@
 package com.eugene.patterns.abstractfactory;
 
-public class WindowsButton implements Button {
+public class WindowsCheckbox implements Checkbox {
     @Override
     public void render() {
-        System.out.println("Rendering Windows button");
+        System.out.println("Rendering Windows checkbox");
     }
 }

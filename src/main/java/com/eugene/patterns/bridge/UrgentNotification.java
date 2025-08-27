@@ -1,4 +1,14 @@
 package com.eugene.patterns.bridge;
 
-public class UrgentNotification {
+import lombok.AllArgsConstructor;
+
+@AllArgsConstructor
+public class UrgentNotification implements Notification {
+
+    private final MessageSender messageSender;
+
+    @Override
+    public void notifyUser(String destination, String message) {
+        messageSender.send(destination, "Urget notification: " + message);
+    }
 }

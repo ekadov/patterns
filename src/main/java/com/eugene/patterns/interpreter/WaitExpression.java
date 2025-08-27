@@ -1,15 +1,15 @@
 package com.eugene.patterns.interpreter;
 
-public class MoveExpression implements Expression{
+public class WaitExpression implements Expression {
 
-    private String direction;
+    private int duration;
 
-    public MoveExpression(String direction) {
-        this.direction = direction;
+    public WaitExpression(int duration) {
+        this.duration = duration;
     }
 
     @Override
     public void interpret(Context context) {
-        context.move(direction);
+        context.waitSeconds(duration);
     }
 }
